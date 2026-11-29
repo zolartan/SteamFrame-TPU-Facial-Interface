@@ -19,9 +19,10 @@ Print only weighs 17g (similar/same as the stock pad).
 ![TPU Inteface OrcaSlicer](images/SteamFrame-TPU-FI-3d-print.png)
 
 
-![PEGT print front](images/PETG-print-front.jpg)
+![PETG print front](images/PETG-print-front.jpg)
 
 
-![PEGT print back](images/PETG-print-back.jpg)
+![PETG print back](images/PETG-print-back.jpg)
 
-![TPU print](images/TPU-print.jpg
+
+![TPU print](images/TPU-print.jpg)
