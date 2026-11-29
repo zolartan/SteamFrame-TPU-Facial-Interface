@@ -11,3 +11,17 @@ Then push the Frame to your face and pull the Frame battery to the rear of your 
 It is quite comfortable, though not as comfortable as the stock pad. I tried the print also in PETG but that was much to hard and uncomfortable. My print came out super stringy (filament more water than filament due to cheap leaky vacuum bags used for storage). The surface was consequently quite rough and uncomfortable. Putting some masking tape on helped a lot (though it looks quite ugly now). Having dry filament should help a lot and might make the masking tape unnecessary. As could using PLA for supports (not supported by my 3d printer) or printing it with the face touching side facing upwards. 
 
 Print only weighs 17g (similar/same as the stock pad).
+
+
+![TPU Inteface Blender](images/Steam-Frame-TPU-FI.png)
+
+
+![TPU Inteface OrcaSlicer](images/SteamFrame-TPU-FI-3d-print.png)
+
+
+![PEGT print front](images/PETG-print-front.jpg)
+
+
+![PEGT print back](images/PETG-print-back.jpg)
+
+![TPU print](images/TPU-print.jpg
