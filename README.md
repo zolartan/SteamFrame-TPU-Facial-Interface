@@ -1,4 +1,4 @@
-This is a simple simple 3d printable TPU (98A) facial interface for the Steam Frame for active games. 
+This is a simple 3d printable TPU (98A) facial interface for the Steam Frame for active games. 
 If you use the Frame for active games (e.g. Beat Saber, ElevenVR, Gorilla Tag) the standard facial interface will get soaked in sweat and will be difficult to keep clean in the long term as Valve recommends to only "gently wipe [the pads] with a smooth cloth dampened with cold water".
 
 There seem to be no pleather facial interfaces for the Steam Frame yet (November 2026). Therefore, I created this simple 3d printeable pad/facial interface.
